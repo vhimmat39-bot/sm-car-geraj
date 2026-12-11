@@ -1,0 +1,378 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --gold: #f5b923;
+}
+
+body {
+    background: #080808;
+    color: white;
+}
+
+/* HEADER */
+header {
+    min-height: 85px;
+    padding: 12px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #080808;
+    border-bottom: 2px solid var(--gold);
+}
+
+.logo {
+    text-decoration: none;
+    color: var(--gold);
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+}
+
+.car-logo {
+    grid-row: span 2;
+    font-size: 35px;
+}
+
+.logo-name {
+    font-size: 32px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.logo-sub {
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.book-btn {
+    background: var(--gold);
+    color: black;
+    padding: 13px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    padding: 45px 5%;
+    background-image:
+        linear-gradient(90deg, rgba(0,0,0,.9), rgba(0,0,0,.2)),
+        url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=1600");
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.welcome {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 1.1;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0 22px;
+}
+
+.gold-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: black;
+    padding: 13px 23px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.gold-btn:hover,
+.book-btn:hover {
+    background: white;
+}
+
+/* HEADINGS */
+h2 {
+    font-size: 28px;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+h2 span {
+    color: var(--gold);
+}
+
+.subtitle {
+    color: #ccc;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+/* ABOUT AND SERVICES */
+.about-services {
+    display: grid;
+    grid-template-columns: 1fr 1.8fr;
+    gap: 35px;
+    padding: 35px 4%;
+    border-bottom: 1px solid #333;
+}
+
+.about {
+    align-self: center;
+}
+
+.about p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.location {
+    color: var(--gold) !important;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.services {
+    text-align: center;
+}
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.service-card {
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+    padding: 18px 8px;
+    background: #111;
+    transition: .3s;
+}
+
+.service-card:hover {
+    background: #29200d;
+    transform: translateY(-5px);
+}
+
+.service-card div {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.service-card h3 {
+    font-size: 14px;
+}
+
+/* GALLERY, REVIEWS, CONTACT */
+.lower-sections {
+    display: grid;
+    grid-template-columns: 1.2fr 1.2fr 1fr;
+    gap: 25px;
+    padding: 25px 4%;
+}
+
+.gallery-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.gallery-list img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    border: 1px solid var(--gold);
+    border-radius: 9px;
+}
+
+.gallery-list img:hover {
+    transform: scale(1.04);
+}
+
+.review-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.review-card {
+    background: #111;
+    border: 1px solid var(--gold);
+    border-radius: 10px;
+    padding: 15px 8px;
+    text-align: center;
+}
+
+.stars {
+    color: var(--gold);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.review-card p {
+    font-size: 13px;
+    color: #ddd;
+    line-height: 1.5;
+}
+
+.review-card h4 {
+    color: var(--gold);
+    margin-top: 12px;
+}
+
+.contact > p {
+    color: #ddd;
+    margin: 12px 0;
+}
+
+.contact-info {
+    font-size: 14px;
+}
+
+.map {
+    margin-top: 18px;
+    border: 1px solid var(--gold);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.map iframe {
+    width: 100%;
+    height: 130px;
+    border: 0;
+    display: block;
+}
+
+.map-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--gold);
+}
+
+/* FOOTER */
+footer {
+    padding: 20px 4%;
+    border-top: 2px solid var(--gold);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+footer strong {
+    color: var(--gold);
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    background: #00c967;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 35px;
+    font-weight: bold;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+    }
+
+    .about-services {
+        grid-template-columns: 1fr;
+    }
+
+    .service-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .lower-sections {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .gallery-list img {
+        height: 100px;
+    }
+
+    .review-list {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
